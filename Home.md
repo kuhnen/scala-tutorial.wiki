@@ -10,7 +10,7 @@ A monad is defined in the [wikibook](http://en.wikibooks.org/wiki/Haskell/Unders
 
 How do these elements translate into Scala? Let's examine them one by one.
 
-    
+```    
 sealed trait Maybe[+A] {
 
   def flatMap[B](f: A => Maybe[B]): Maybe[B]
@@ -28,7 +28,7 @@ case class Just[+A](a: A) extends Maybe[A] {
   override def flatMap[B](f: A => Maybe[B]) = f(a)
 
 }
-    
+``` 
 
 
 **Type Constructor**
